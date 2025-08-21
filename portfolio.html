@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap-5.2.3-dist/css/bootstrap.min.css">
+
+    <style>
+        nav{
+            background-color: #35A99C;
+        }
+        .btn{
+            background:#5d97ea;
+        }
+        footer{
+            background-color: #363d73;
+        }
+        form{
+            width: 400px;
+        }
+       .grid-container {
+           display: grid;
+           grid-template-columns: repeat (3, 1fr);
+           gap: 20px;
+           }
+        .card{
+             background: #f8f8f8;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgb(0, 0, 0,0.08);
+            transition: transform 0.3s ease;
+            width: 100%;
+
+        }
+        .msg{
+            height: 150px;
+        }
+        #serv img{
+            height: 20px;
+            width: 20px;   
+        }
+        .my-img{
+            width: 80vh;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div>
+         <nav class="navbar navbar-expand-lg navbar-dark  sticky-top show">
+        <div class="container-fluid ms-auto">
+            <a class="navbar-brand text-white" href="#">Eku Sharone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto ">
+
+                    <li class="nav-item">
+                        <a class="nav-link active text-center text-white" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#port">Portfolio</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link text-white" href="#about" data-bs-toggle=""> About </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#serv"> Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#contact"> Contact Me</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    </div><br><br>
+
+    <div>
+        <div class="container-fluid" id="home">
+            <p> Hello I'm </p>
+            <h4>Arrey Sharone</h4>
+            <p> A Software Engineer with 3 years of Experience</p>
+            <div class="gap-1">
+                <button class="text-white btn"> Hire Me</button>
+                <button class="text-white btn">Get Resume</button>
+            </div>
+        </div>
+
+        <img src="">
+    </div><br><br>
+
+    <div class="container">
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card rounded-1">
+        <img src="./img/webdes.jpeg" class="card-img-top" alt="">
+        <div class="card-body text-center">
+          <h5 class="card-title">Web Design</h5>
+          <p class="card-text">Designing</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card rounded-1">
+        <img src="./img/webdev.jpeg" class="card-img-top" alt="">
+        <div class="card-body text-center">
+          <h5 class="card-title">Web Development</h5>
+          <p class="card-text">Development</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card rounded-1">
+        <img src="./img/seo.jpeg" class="card-img-top" alt="">
+        <div class="card-body text-center">
+          <h5 class="card-title">SEO</h5>
+          <p class="card-text">Optimization</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+    <div class="card rounded-1 ">
+            <img src="./img/conwrit.jpeg" class="card-img-top" alt="...">
+            <div class="card-body text-center">
+                <h5 class="card-title">Content Writing</h5>
+                <p class="card-text"> Writing</p>
+               
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+    <div class="card rounded-1 ">
+            <img src="./img/wp.jpeg" class="card-img-top" alt="...">
+            <div class="card-body text-center">
+                <h5 class="card-title">Wordpress Dev</h5>
+                <p class="card-text"> Content Management System</p>
+            </div>
+            </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+            <div class="card rounded-1">
+            <img src="./img/ve.jpeg" class="card-img-top" alt="...">
+            <div class="card-body text-center">
+                <h5 class="card-title">Video Editing</h5>
+                <p class="card-text">Editing</p>
+            </div>
+        </div>
+    </div>    
+  </div>
+</div>
+
+
+
+    <section class="text-white justify-item-space-around align-item-center bg-primary d-flex" id="about">
+        <div class="gap-1">
+            <h2 class="text-center"> About Me</h2>
+            <p>JavaScript (JS) is a high-level, interpreted or just-in-time compiled programming language primarily known for its role in web development. It is one of the three core technologies of the World Wide Web, alongside HTML and CSS.
+Key characteristics and uses:
+<p>Client-side interactivity:
+JavaScript enables dynamic and interactive features on webpages, such as animated graphics, interactive maps, form validation, and content updates without full page reloads.
+</p>
+<p> development:
+With runtimes like Node.js, JavaScript can also be used for server-side development, building web servers, APIs, and backend services.</p><p>
+Versality:Beyond web development, JavaScript is used in various other domains, including mobile app development (React Native), desktop applications (Electron), and even IoT devices.
+<p>Dynamic and flexible:
+It is a dynamically typed language, meaning variable types are determined at runtime. It supports multiple programming paradigms, including imperative, functional, and object-oriented.
+</p><p>
+JavaScript boasts a vast ecosystem of libraries and frameworks (e.g., React, Angular, Vue.js for frontend, Express.js for backend) that accelerate development and provide robust solutions for various needs.</p>
+        </div>
+        <div>
+            <img src="./img/5BB2D480-CB38-402A-BD21-A3D39F3431E3.JPG" class="my-img">
+        </div>
+    </section><br><br>
+
+    <h3 class="text-center">My Services</h3>
+  <div class="container">
+     <div class="row text-center" id="serv">
+
+        <div class=" bg-light text-center m-4 col-md-4 mb-4">
+            <img src="./img/webdesL.jpeg" class="logo-img">
+            <h6 class="text-center text-info">Web Design</h6>
+            <p>Web design is the process of planning, creating, and organizing the layout, structure, and visual elements of a website. It focuses on how a website looks and how users interact with it. Web design involves choosing colors, fonts, images, graphics, and overall page structure to ensure the site is attractive, professional, and easy to navigate. A good design also considers user experience (UX), ensuring visitors can find information quickly and comfortably. Modern web design emphasizes responsiveness, meaning websites should adapt to different devices such as phones, tablets, and desktops. Tools like Figma, Adobe XD, and Canva help in designing website interfaces, while knowledge of HTML and CSS can bring those designs to life. Effective web design not only makes a website visually appealing but also builds trust, improves accessibility, and helps achieve business or personal goals online.</p>
+        </div>
+        <div class="r bg-light text-center m-4 col-md-4 mb-4">
+            <img src="./img/wdevL.jpg" class="logo-img">
+            <h6 class="text-center text-success">Web Development</h6>
+            <p>Web development refers to the process of designing, creating, and maintaining websites and web applications. It involves both the visual and functional aspects of a website, ensuring that it not only looks appealing but also works efficiently. Web development is typically divided into front-end development, which deals with the user interface and experience, and back-end development, which focuses on databases, servers, and application logic. Developers use technologies such as HTML, CSS, JavaScript, and frameworks to build responsive and interactive platforms. Modern web development also emphasizes speed, security, accessibility, and compatibility across devices. It plays a vital role in today’s digital world by enabling businesses, organizations, and individuals to reach wider audiences, provide services online, and create interactive experiences that drive growth and communication.</p>
+        </div>
+        <div class=" bg-light text-center p-2 m-4 col-md-4 mb-4">
+            <img src="./img/seoL.jpeg" class="logo-img">
+            <h6 class="text-center text-success">SEO</h6>
+            <p>Search Engine Optimization (SEO) is the practice of improving a website’s visibility and ranking on search engines like Google, Bing, or Yahoo. It involves using techniques that make web pages more attractive and relevant to both search engines and users. SEO can be divided into on-page SEO, which focuses on optimizing content, keywords, titles, and site structure, and off-page SEO, which involves link building and online reputation. There is also technical SEO, which ensures site speed, mobile responsiveness, and proper indexing. The main goal of SEO is to drive organic (non-paid) traffic, increase online presence, and improve user experience. Effective SEO helps businesses, organizations, and individuals reach their target audience, build credibility, and achieve long-term growth in the digital space.</p>
+        </div>
+        <div class=" bg-light text-center p-2 m-4 col-md-4 mb-4">
+            <img src="./img/cwL.png" class="logo-img">
+            <h6 class="text-center text-success">Content Writing</h6>
+            <p>Content writing is the process of creating written material for digital or print platforms with the purpose of informing, engaging, or persuading an audience. It plays a crucial role in marketing, branding, and communication by delivering messages that connect with readers. Content writing can take different forms such as blog posts, articles, website content, social media captions, product descriptions, and more. A good content writer focuses on clarity, originality, and relevance, while also considering the target audience’s needs. In the digital space, content writing often integrates SEO strategies to improve search engine visibility and drive traffic. Beyond just words, it involves research, creativity, and the ability to present ideas in a compelling way. Effective content writing helps businesses build trust, establish authority, and achieve their goals by turning simple information into meaningful communication.</p>
+        </div>
+        <div class=" bg-light text-center p-2 m-4 col-md-4 mb-4">
+            <img src="./img/wpL.png" class="logo-img">
+            <h6 class="text-center text-success">WordPress</h6>
+            <p>WordPress is one of the most popular content management systems (CMS) used to create and manage websites without requiring advanced programming skills. It is an open-source platform that powers millions of websites worldwide, ranging from personal blogs to large business and e-commerce sites. WordPress offers flexibility through its wide variety of themes and plugins, allowing users to customize design, functionality, and performance with ease. It supports multimedia content, is SEO-friendly, and provides a user-friendly dashboard that makes website management simple even for beginners. WordPress also has a large community of developers and users who contribute to its growth and provide support. Because of its scalability, security features, and adaptability, WordPress has become a preferred choice for individuals, businesses, and organizations looking to build professional and responsive websites.</p>
+        </div> 
+        <div class=" bg-light text-center p-2 m-4 col-md-4 mb-4">
+            <img src="./img/veL.png" class="logo-img">
+            <h6 class="text-center text-success">Video Editing</h6>
+            <p>Video editing is the art and technique of modifying and combining video clips to create a well-structured and engaging final product. It includes processes such as trimming, merging, adding transitions, inserting music, adjusting audio, applying visual effects, and correcting colors. Video editing can be used in films, advertisements, YouTube videos, social media content, and professional presentations. Modern editing software like Adobe Premiere Pro, DaVinci Resolve, and iMovie makes the process more efficient and accessible. Beyond technical skills, video editing requires creativity, storytelling ability, and attention to detail to ensure the message is clear and impactful. In today’s digital age, where video content dominates online platforms, video editing has become an essential skill for communication, entertainment, education, and marketing, helping creators capture and maintain audience attention effectively.</p>
+        </div>       
+       </div>
+      </div>
+    </div><br><br>
+
+     <h3 class="text-center">Contact Me</h3>
+    <div class="container d-flex justify-content-left align-item-center g-4" id="contact">
+        <div>
+        <form class="bg-light mx-auto">
+            <p class="">Get In Touch</p>
+            <div class="contactme">
+            <input type="text" name="Your Name" class="p-1 form-control rounded-1 "><br>
+            <input type="email" name="Your Email"class="p-1 form-control  rounded-1 " ><br>
+            <input type="number" name="Contact"class="p-1 form-control  rounded-1 "><br>
+            <input type="message" class="p-1 form-control rounded-1 msg "><br><br>
+            <button type="button" class="text-white btn form-control rounded-1 ">Send Message</button>
+            </div>
+        </form>
+        </div>
+        <div class="p-4 ">
+            <p>My Contact Details</p>
+            <span>EMAIL</span>
+            <p>example@email.com</p>
+            <span>PHONE</span>
+            <p> +971 0123456789</p>
+            <span>FAX</span>
+            <p>+971 0123456789</p>
+            <span>ADDRESS</span>
+            <p>San Francisco, CA</p>
+            <p> 4th Floor 8 Lower</p>
+            <p> San Francisco street, M1 50F</p>
+        </div>
+    </div><br>
+
+    <footer  class="p-5 w-100">
+        <p class="text-white text-center"> Copyright &copy; 2025 All rights reserved | This portfolio website template is created by SharoneSneh</p>
+        <div class="">
+            <img src="./img/fb.jpg" class="icons">
+            <img src="./img/ig.jpeg" class="icons">
+            <img src="./img/twit.png" class="icons">
+            <img src="./img/in.png" class="icons">
+        </div>
+    </footer>
+    
+
+
+</body>
+</html>
